@@ -1,0 +1,38 @@
+{
+  "name": "flashreport-app",
+  "version": "0.1.0",
+  "description": "Otomatisasi Flash Report (FR) — engine KPI/INCREMENT (Fase 1), grafik (Fase 2), UI web frontend-only (Fase 3).",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.node.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "cli": "node --experimental-strip-types src/engine/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate": "vitest run test/golden-compute.test.ts test/validation-units.test.ts test/edge-cases.test.ts"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "idb": "^8.0.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.8",
+    "jszip": "^3.10.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.0"
+  }
+}
